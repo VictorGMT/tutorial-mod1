@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "tutorial-mod",
+	"version": "${version}",
+	"name": "Tutorial Mod",
+	"description": "Tutorial mod by victor!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://victor.net/",
+		"sources": "https://github.com/mod-minecraft-tutorial"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/tutorial-mod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.victor.tutorialmod.TutorialMod"
+		],
+		"fabric-datagen": [
+			"net.victor.tutorialmod.TutorialModDataGenerator"
+		],
+		"client:": [
+			"net.victor.tutorialmod.TutorialModClient"
+		]
+	},
+	"mixins": [
+		"tutorial-mod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
